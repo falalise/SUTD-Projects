@@ -1,7 +1,7 @@
 import streamlit as st 
 
 ## The logic for the calculation is stored in functions in mylibrary.py 
-import mylibrary
+import Streamlit_Ticketing_Website.mylibrary as mylibrary
 import pandas as pd
 from datetime import date
 ## User Interface ---------------------------------------------------------------------
